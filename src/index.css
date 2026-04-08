@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Outfit:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-artiq-light: #BFE6FF;
+  --color-artiq-primary: #0DA6D8;
+  --color-artiq-teal: #006074;
+  --color-artiq-dark: #002C36;
+  --color-artiq-deep: #111E2F;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-artiq-deep antialiased;
+  }
+}
+
+.title-style {
+  @apply font-sans font-extrabold text-[36px] leading-tight tracking-tight;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-artiq-light/30 shadow-xl;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-artiq-primary to-artiq-teal;
+}
